@@ -1,9 +1,9 @@
-# Tlacitko
+# Tlačítko přepíná svit led
 
 ## Účel/Zadání/Funkce
 
-*tlacitko reaguje na hranu 
-*kdyz tlacitko pustim prepne se svit ledky
+* tlacitko reaguje na hranu 
+* kdyz tlacitko pustim prepne se svit ledky
 
 
 ## Schéma zapojení
