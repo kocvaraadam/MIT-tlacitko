@@ -38,6 +38,8 @@ int main(void){
             if(btn_state == 0 && PUSH(BTN)){ 
                 REVERSE(LED);
             }
+
+            
             btn_state = PUSH(BTN);
         }
     } 
